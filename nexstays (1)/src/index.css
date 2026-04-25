@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-midnight-blue: #0A1A2F;
+  --color-electric-blue: #00AEEF;
+  --color-electric-blue-hover: #009BD6;
+  --color-soft-gold: #C8A96A;
+  
+  --font-heading: "Montserrat", sans-serif;
+  --font-body: "Inter", sans-serif;
+  
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+}
+
+@layer base {
+  body {
+    @apply bg-midnight-blue text-white font-body antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/20 shadow-lg;
+  }
+  .glass-dark {
+    @apply bg-midnight-blue/60 backdrop-blur-md border border-white/10 shadow-lg;
+  }
+  .text-glow {
+    text-shadow: 0 0 10px rgba(0, 174, 239, 0.5);
+  }
+  .box-glow {
+    box-shadow: 0 0 15px rgba(0, 174, 239, 0.3);
+  }
+}
